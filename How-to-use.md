@@ -1,4 +1,4 @@
-To be able to chat you have to ensure that the ip address and port number is the same in all the Clients, and that the Server code has the same port number as well. In the client code the ip address can be changed in line 21 and the port number can be changed in line 30; the codelines is illustrated below:
+To be able to use the chat program,  you have to ensure that the port number is the same in all the clients and the server. The IP address used for the clients must be the same as that of the server. In the client code, the IP address can be changed in line 21 and the port number can be changed in line 30; the codelines is illustrated below:
 
 21 `string ipAddress = "172.20.10.3"`
 
